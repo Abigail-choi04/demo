@@ -1,0 +1,2245 @@
+
+
+--- CONTENT FROM FILE: ml mod1.pdf ---
+
+
+--- TEXT FROM PAGE 1 ---
+Machine Learning
+1Presentation Material
+Department of Computer Science & Engineering (AI & ML)
+Course Code:  23AM3501 Semester:  V
+Course Title:  Machine Learning Year:  2025
+--- TEXT FROM PAGE 2 ---
+MODULE 1
+Syllabus
+Well posed learning problems, Designing a Learning system. Introduction to 
+AI, Machine learning and Deep learning with applications. Types of learning: 
+supervised, unsupervised  and reinforcement learning. Perspective and 
+Issues in Machine Learning. Settings of the learning problem.
+Classical paradigm of solving learning problems, The learning problems--
+classes and types of learning, fundamental of statistical learning and its 
+framework. Introduction to feature representation and extraction.
+2 Department of Computer Science & Engineering Course Name & Course Code
+--- TEXT FROM PAGE 3 ---
+•Learning - improve automatically with experience
+•Using past experiences to improve future  performanceWhat is Learning?
+--- TEXT FROM PAGE 4 ---
+How we learn?
+▪Rote Learning (memorization)
+▪Memorizing things without knowing the concept/ logic  behind them
+▪Passive Learning (instructions)
+▪Learning from a teacher/expert.
+▪Analogy (experience)
+▪Learning new things from our past experience.
+▪Inductive Learning (experience)
+▪On the basis of past experience formulating a generalized  concept.
+▪Deductive Learning
+▪Deriving new facts from past facts.
+--- TEXT FROM PAGE 5 ---
+Introduction to AI, ML and DL
+Course Name & Course Code Department of Computer Science & Engineering 5
+
+--- TEXT FROM PAGE 11 ---
+What is AI?
+Course Name & Course Code Department of Computer Science & Engineering 11
+--- TEXT FROM PAGE 12 ---
+Types of AI
+AI-1 & 20AM2401 Department of Computer Science & Engineering 12
+--- TEXT FROM PAGE 13 ---
+Type-1 : Based on Capabilities
+1. Weak AI or Narrow AI:
+•Narrow AI is a type of AI which is able to perform a 
+dedicated task with intelligence . The most common and 
+currently available AI is Narrow AI in the world of 
+Artificial Intelligence.
+•Narrow AI cannot perform beyond its field or limitations , 
+as it is only trained for one specific task . Hence it is also 
+termed as weak AI. Narrow AI can fail in unpredictable 
+ways if it goes beyond its limits.
+•Apple Siriis  a good example of Narrow AI, but it operates 
+with a limited pre-defined range of functions.
+•IBM's Watson supercomputer also comes under Narrow 
+AI, as it uses an Expert system approach combined with 
+Machine learning and natural language processing.
+•Some Examples of Narrow AI are playing chess, 
+purchasing suggestions on e-commerce site, self-driving 
+cars, speech recognition, and image recognition .
+AI-1 & 20AM2401 Department of Computer Science & Engineering 13
+--- TEXT FROM PAGE 14 ---
+Type-1 : Based on Capabilities
+AI-1 & 20AM2401 Department of Computer Science & Engineering 142. General AI:
+•General AI is a type of intelligence which could 
+perform any intellectual task with efficiency 
+like a human .
+•The idea behind the general AI to make such a 
+system which could be smarter and think like 
+a human by its own .
+•Currently, there is no such system exist which 
+could come under general AI and can perform 
+any task as perfect as a human.
+•The worldwide researchers are now focused 
+on developing machines with General AI.
+•As systems with general AI are still under 
+research, and it will take lots of efforts and 
+time to develop such systems.
+--- TEXT FROM PAGE 15 ---
+Type-1 : Based on Capabilities
+AI-1 & 20AM2401 Department of Computer Science & Engineering 153. Super AI:
+•Super AI is a level of Intelligence of 
+Systems at which machines could surpass 
+human intelligence, and can perform any 
+task better than human with cognitive 
+properties.  It is an outcome of general AI.
+•Some key characteristics of strong AI 
+include capability include the ability to 
+think, to reason,solve the puzzle, make 
+judgments, plan, learn, and communicate 
+by its own .
+•Super AI is still a hypothetical concept of 
+Artificial Intelligence. Development of such 
+systems in real is still world changing task.
+
+--- TEXT FROM PAGE 16 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 161. Reactive Machines
+•Purely reactive machines are the most 
+basic types of Artificial Intelligence.
+•Such AI systems do not store memories or 
+past experiences  for future actions.
+•These machines only focus on current 
+scenarios  and react on it as per possible 
+best action.
+•IBM's Deep Blue system is an example of 
+reactive machines.
+•Google's AlphaGo is also an example of 
+reactive machines.
+--- TEXT FROM PAGE 17 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 172. Limited Memory
+•Limited memory machines can store 
+past experiences  or some data for a 
+short period of time.
+•These machines can use stored data for 
+a limited time period only.
+•Self-driving cars are one of the best 
+examples of Limited Memory systems. 
+These cars can store recent speed of 
+nearby cars, the distance of other cars, 
+speed limit, and other information to 
+navigate the road .
+--- TEXT FROM PAGE 18 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 183. Theory of Mind
+•Theory of Mind AI should understand 
+the human emotions, people, beliefs, 
+and be able to interact  socially like 
+humans.
+•This type of AI machines are still not 
+developed,  but researchers are making 
+lots of efforts and improvement for 
+developing such AI machines.
+--- TEXT FROM PAGE 19 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 194. Self-Awareness
+•Self-awareness AI is the future of AI . These 
+machines will be super intelligent , and will 
+have their own consciousness, sentiments, 
+and self-awareness.
+•These machines will be smarter than 
+human mind .
+•Self-Awareness AI does not exist in reality 
+still and it is a hypothetical concept .
+•If the machine learns to examine , 
+investigate and identify ways to 
+improve its own design and functions 
+and update itself into smarter and 
+robust pieces
+--- TEXT FROM PAGE 20 ---
+AI System
+•An AI system is composed of an agent and its environment . 
+•The agents act in their environment. 
+•The environment may contain other agents.
+20
+ AI-1 & 20AM2401 Department of Computer Science & Engineering
+--- TEXT FROM PAGE 21 ---
+Applications of AI
+Course Name & Course Code Department of Computer Science & Engineering 21
+--- TEXT FROM PAGE 22 ---
+https://medium.com/curai-tech/the-science-of-assisting-medical-diagnosis-from-expert-systems-to-machine-learned-models-cc2ef0b03098
+--- TEXT FROM PAGE 24 ---
+20AM3602
+Components of Expert Systems
+User interface (UI)
+Users interact with interactive UI. The UI will take all the parameters and pass the 
+information to the inference engine . After computing the result from the user's input, 
+UI then shows the result on the screen .
+Inference engine
+The mind of the expert system has all the predefined rules to use the information 
+from the knowledge base . It takes user input queries from the user interface and 
+applies knowledge facts and rules . It can also deduce the problem to find a solution. 
+Two strategies are used to find the answer to the problem:
+•Forward chaining: It uses rules of inference and data to deduce more rules until it 
+comes to a conclusion . And adds new information to its database for future 
+problems. It moves its reasoning toward the goal. Its approach can be called data-
+driven reasoning .
+•Backward chaining : It works its way back from the goal . So basically, it does the 
+backtracking from the goal state to the present state. It is goal-driven reasoning. As 
+the goal is already known, it becomes easy to use rules of inference to find the 
+solution.
+--- TEXT FROM PAGE 25 ---
+20AM3602
+Components of Expert Systems
+Knowledge base
+It is the database where experts' knowledge is stored . Knowledge engineers gather 
+knowledge from the experts and keep it in the knowledge base. Knowledge can be 
+heuristic or factual :
+•Heuristic knowledge is disordered information in nature.
+•Factual knowledge is based on facts that are proven and widely accepted.
+Explanation base
+It is the optional component that shows the user the explanation of the solution. It shows 
+the reason why it suggests the proposed solution.
+--- TEXT FROM PAGE 35 ---
+Where we are?
+
+--- TEXT FROM PAGE 36 ---
+Well posed learning problems
+--- TEXT FROM PAGE 37 ---
+Well posed learning problems
+•Well-Posed Learning Problems
+▪Learning is broadly defined as any computer program that  improves its performance 
+at some task through experience.
+▪Definition: Machine Learning
+•A computer program is said to learn from experience E  with respect to some class 
+of tasks T and performance  measure P, if its performance at tasks in T, as measured 
+ by P, improves with experience E.
+--- TEXT FROM PAGE 38 ---
+Ex1: A checkers learning problem
+•Task T - Playing checkers
+•Performance  Measure  P - Percentage  of  games won against 
+opponent
+•Training Experience  E - Playing  practice  games against itself
+
+--- TEXT FROM PAGE 39 ---
+Checkers Board
+
+--- TEXT FROM PAGE 40 ---
+Ex2: A handwriting recognition learning  problem
+▪Task T: recognizing and classifying handwritten words  within images
+▪Performance measure P: percent of words correctly  classified
+▪Training experience E:
+•a database of handwritten  words with given  classifications
+
+--- TEXT FROM PAGE 41 ---
+Ex3: A robot driving learning problem
+▪T: driving on public 4-lane highways using vision sensors
+▪P: average distance traveled before an error (as judged  by human overseer)
+▪E: a sequence of images and steering commands  recorded by observing a 
+human driver
+
+--- TEXT FROM PAGE 42 ---
+Designing a Learning system
+--- TEXT FROM PAGE 43 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 44 ---
+Problem Description
+
+--- TEXT FROM PAGE 46 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 47 ---
+Choosing a training experience
+
+--- TEXT FROM PAGE 48 ---
+Choosing a training experience
+
+--- TEXT FROM PAGE 49 ---
+Partial Design of Checkers Learning  Program
+
+--- TEXT FROM PAGE 50 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 51 ---
+Choosing the Target Function
+
+--- TEXT FROM PAGE 52 ---
+Choosing the Target Function (1)
+
+--- TEXT FROM PAGE 53 ---
+Choosing the Target Function (3)
+
+--- TEXT FROM PAGE 54 ---
+Choosing the Target Function (4)
+
+--- TEXT FROM PAGE 55 ---
+Choosing the Target Function (5)
+▪V(b) for an arbitrary board state b in B
+•if b is a final board state that is won, then V(b) = 100
+•   …. is lost, then V(b) = -100 , 
+•   … is drawn, then V(b) = 0
+•if b is not a final state , then V(b) = V(b’),
+•where b' is the best final board state that can be achieved
+•starting from b and playing optimally until the end of the game
+▪V(b) gives a recursive definition for board state b
+▪Not usable because not efficient to compute except is first three  trivial cases
+▪V is a nonoperational definition
+--- TEXT FROM PAGE 56 ---
+Choosing the Target Function (6)
+▪Goal of learning is to discover an operational description of V
+▪Learning the target function is often called function  approximation
+▪Approximated function is Referred to as Vˆ
+--- TEXT FROM PAGE 57 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 58 ---
+Choosing a Representation for the  Target function
+
+--- TEXT FROM PAGE 59 ---
+Partial Design of Checkers Learning  Program
+
+--- TEXT FROM PAGE 60 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 62 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 63 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 64 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 65 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 66 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 67 ---
+The final design
+
+--- TEXT FROM PAGE 68 ---
+The final design
+
+--- TEXT FROM PAGE 69 ---
+Summary of final design
+
+--- TEXT FROM PAGE 70 ---
+Summary of choices in 
+ designing the 
+checkers  learning 
+program
+--- TEXT FROM PAGE 71 ---
+Traditional  ApproachTraditional  Approach
+--- TEXT FROM PAGE 72 ---
+ML can help to human to learn
+
+--- TEXT FROM PAGE 73 ---
+Why Machine Learning?
+
+--- TEXT FROM PAGE 74 ---
+What is Machine Learning?
+▪General definition:
+•Machine Learning is the field of study that gives computers  the ability to learn without 
+being   explicitly programmed.  Arthur Samuel, 1959
+▪And a more engineering-oriented one:
+•A computer program is said to learn  from experience E
+•with respect to some task T and  some performance measure P ,
+•if its performance on T, as measured by P , improves with  experience E .
+•Tom Mitchell, 1997
+--- TEXT FROM PAGE 75 ---
+What is Machine Learning
+▪The process of learning begins with:
+•observations or data, such as examples,
+•direct experience, or instruction, in order to look for  patterns in data
+•and make better decisions in the future based on the  examples that we provide .
+▪The primary aim is to allow the computers learn automatically  without human 
+intervention or  assistance and adjust actions  accordingly .
+--- TEXT FROM PAGE 80 ---
+Cheat sheet helps you to choose thr right algorithm from designer of predictive analytics model.
+Designer Supports – 2 types of Components – Classic  Prebuilt Component and custom component
+--- TEXT FROM PAGE 85 ---
+Supervised Learning - Classification
+
+--- TEXT FROM PAGE 89 ---
+Unsupervised  Learning-Clustering
+
+--- TEXT FROM PAGE 94 ---
+Reinforcement Learning
+--- TEXT FROM PAGE 96 ---
+Difference -Types of Machine Learning
+Supervised Learning Unsupervised Learning Reinforcement Learning
+•Make the Machine to Learn 
+Explicitly
+•Data with Clearly Defined Output is 
+given
+•Predict Outcome or Future•Machine understands the Data
+•Evaluation is qualitative or 
+Indirect
+•Does not Predicted anything 
+specific•An Approach to AI
+•Reward based Learning
+•Machine learns how to act 
+in a certain environment
+The Input data or training data 
+consists of predetermined labelled 
+datasets consists of data related to 
+independent and response variables 
+(labeled). E.g. True/False, 
+Positive/Negative, Spam/Not Spam etc. The training data consists of 
+unlabeled datasets (unlabeled). The algorithm is trained to 
+map action to situation so 
+that the reward or feedback 
+signal is maximized. 
+Models involve designing the function 
+or a classifier. These models are 
+trained using some of algorithms like: 
+Classification and Regression to 
+properly tune (parameter values are 
+adjusted) to achieve a suitable level of 
+accuracy.Models involve designing a 
+classifier  by deducing existing 
+patterns or cluster in the training 
+datasets.
+The models are trained using 
+some of algorithms like: 
+Clustering and Dimensionality 
+ReductionModels involve designing  a 
+classifier that is not 
+programmed directly to 
+choose the action, but 
+instead trained to find the 
+most rewarding actions by 
+trial and error.InputTraining
+Output
+InputOutput
+InputOutputRewards
+--- TEXT FROM PAGE 97 ---
+ML – Types  of Learning
+
+--- TEXT FROM PAGE 98 ---
+ML – Types of Learning
+--- TEXT FROM PAGE 99 ---
+Why is ML is Important?
+▪Some tasks cannot be defined well, except by  examples (e.g., recognizing  people).
+▪Relationships and correlations can be hidden within large  amounts of data. Machine 
+Learning/Data Mining may be  able  to find these relationships.
+▪The amount of knowledge available about certain tasks  might be too large for explicit 
+encoding by humans (e.g.,  medical diagnostic).
+▪Environments  change over time.
+▪New knowledge about tasks is constantly being  discovered  by humans. 
+▪It may be difficult to  continuously  re-design systems “by hand”.
+--- TEXT FROM PAGE 100 ---
+Skills required for ML Engineer
+1.Mathematical Skills
+•Probability, Statistics, Linear Algebra, Calculus
+2.Programming  Skills
+•Coding, Algorithms, DS, OOPs
+•Python, R, Matlab, Java
+3.Data Engineering Skills
+•Data Preprocessing, Analysis, Visualization
+4.Knowledge of ML algorithms
+•Shallow and Deep learning
+•Supervised, Semi-Supervised, Unsupervised, Reinforcement
+5.Knowledge of ML Frameworks
+•SciKit Learn, Tensorflow, Caffe, Theano, Spark, …. many more
+--- TEXT FROM PAGE 101 ---
+In summary, ML is great for:
+▪Problems for which existing solutions require a lot of  hand-tuning or long lists of 
+rules: one Machine Learning  algorithm can often simplify code and perform better.
+▪Complex problems for which there is no good solution at  all using a traditional 
+approach: the best Machine  Learning techniques can find a solution.
+▪Fluctuating environments : a Machine Learning system  can adapt to new data.
+▪Getting insights about complex problems and large  amounts of data.
+--- TEXT FROM PAGE 102 ---
+Some issues of Machine Learning
+▪What algorithms can approximate functions well and when?
+▪How does number of training examples influence accuracy?
+▪How does complexity of hypothesis representation impact it?
+▪How does noisy data influence accuracy?
+▪What are the theoretical limits of learnability?
+▪How can prior knowledge of learner help?
+▪What clues can we get from biological learning systems?
+▪How can systems alter their own representations?
+--- TEXT FROM PAGE 108 ---
+Learning rate  is a hyper-parameter that controls the 
+weights of our neural network with respect to the loss 
+gradient. It defines how quickly the neural network updates 
+the concepts it has learned.
+A desirable learning rate is low enough that the network 
+converges to something useful, but high enough that it can 
+be trained in a reasonable amount of time.
+Smaller learning rates require more training epochs 
+(requires more time to train) due to the smaller changes 
+made to the weights in each update, whereas larger 
+learning rates result in rapid changes and require fewer 
+training epochs.   However, larger learning rates often result 
+in a sub-optimal final set of weights.ANN
+--- TEXT FROM PAGE 109 ---
+Learning rate  is a hyper-parameter that controls the weights of our neural network with respect to the loss gradient. It defines how quickly the neural network updates 
+the concepts it has learned.
+A desirable learning rate is low enough that the network converges to something useful, but high enough that it can be trained in a reasonable amount of time.
+             
+
+--- TEXT FROM PAGE 110 ---
+While changing the values of ‘w’, there is no way we can shift the origin of the activation 
+function, i.e., the sigmoid function. On changing the values of ‘w’, only the steepness of 
+the curve will change. There is only one way to shift the origin and that is to include 
+bias ‘b’.Bias (ANN)
+--- TEXT FROM PAGE 111 ---
+Bias (ANN)
+On keeping the value of weight ‘w’ fixed and varying the value of bias ‘b’, we will get the graph below:
+
+--- TEXT FROM PAGE 132 ---
+Dataset: MNIST Digits
+
+--- TEXT FROM PAGE 133 ---
+Visual Object Categorization
+We are given categories for these images:                                                                                                                
+            What are these?
+•A classification problem: predict category y based on image x.
+•Little chance to “hand-craft” a solution, without learning.
+•Applications: robotics, HCI, web search (a real image Google...) 
+--- TEXT FROM PAGE 134 ---
+•Image ClassificationApplications
+
+--- TEXT FROM PAGE 135 ---
+Applications
+
+--- TEXT FROM PAGE 136 ---
+Applications
+
+--- TEXT FROM PAGE 137 ---
+Applications
+
+--- TEXT FROM PAGE 138 ---
+Applications
+•Photo tagging
+
+--- TEXT FROM PAGE 139 ---
+Applications
+
+--- TEXT FROM PAGE 140 ---
+Applications
+▪Segment customers and find the best marketing strategy for  each group
+▪Recommend products for each client based on what similar  clients bought
+▪Detect which transactions are likely to be fraudulent
+▪Predict next year’s revenue
+▪Learning from medical records which treatments are most  effective.
+▪Personal software assistants learning the evolving interests of  their users in order to highlight relevant 
+stories
+▪ from online  newspapers
+▪Autonomous driving
+▪Speech Recognition
+--- TEXT FROM PAGE 141 ---
+Applications
+▪Self Customizing programs - houses learning to optimize  energy costs based on particular usage patterns of
+ their  occupants
+--- TEXT FROM PAGE 143 ---
+Areas/Disciplines influence ML
+
+--- TEXT FROM PAGE 144 ---
+Perspective and Issues in 
+Machine Learning
+--- TEXT FROM PAGE 145 ---
+Perspective in ML
+
+--- TEXT FROM PAGE 146 ---
+Issues in ML
+
+--- TEXT FROM PAGE 147 ---
+Issues in ML
+
+--- TEXT FROM PAGE 148 ---
+Issues in ML
+
+--- TEXT FROM PAGE 149 ---
+Summary
+
+--- TEXT FROM PAGE 150 ---
+Summary
+
+--- TEXT FROM PAGE 151 ---
+Summary
+
+--- TEXT FROM PAGE 152 ---
+Text and Reference Books
+
+--- TEXT FROM PAGE 153 ---
+Use of Statistics in Machine Learning
+•Asking questions about the data
+•Cleaning and preprocessing the data
+•Selecting the right features
+•Model evaluation
+•Model prediction
+--- TEXT FROM PAGE 154 ---
+Population and Sample
+Population :
+•In statistics, the population comprises all observations (data 
+points) about the subject under study.
+•An example of a population is studying the voters in an 
+election. In the 2019 Lok Sabha elections, nearly 900 million 
+voters were eligible to vote in 543 constituencies.
+--- TEXT FROM PAGE 155 ---
+Population and Sample
+Sample:
+In statistics, a sample is a subset of the population. It is a 
+small portion of the total observed population.
+An example of a sample is analyzing the first-time voters 
+for an opinion poll.
+--- TEXT FROM PAGE 156 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+How to calculate median for an even number of values?
+Example:
+9, 8, 5, 6, 3, 4
+Arrange values in order
+3, 4, 5, 6, 8, 9
+Add 2 middle values and calculate their mean.
+Median  = 5+6/2
+Median  = 5.5
+--- TEXT FROM PAGE 157 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+There are various ways to measure the central tendency of data. The most common and 
+most effective numerical measure of the data is 
+•(arithmetic) mean..
+•Median
+•Mode
+--- TEXT FROM PAGE 158 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+Arithmetic mean
+Weighted mean
+
+--- TEXT FROM PAGE 159 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+Mode : Most frequently occurring value in the dataset.
+--- TEXT FROM PAGE 160 ---
+https://www.geeksforgeeks.org/mean-median-and-mode-of-grouped-data/Measuring the Central Tendency (Mean)
+Mean= (f ∑i.xi)/ f∑i = 1100/50 = 22
+ 
+--- TEXT FROM PAGE 161 ---
+https://www.aplustopper.com/calculate-median-grouped-frequency-distribution/Median Calculation of Grouped Frequency Distribution
+
+--- TEXT FROM PAGE 162 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Median 
+Working rule to find median
+Step 1:       Prepare a table containing less than type cumulative frequency with the help of 
+given frequencies.
+Step 2 :      Find out the cumulative frequency to which  N/2 belongs. Class-interval of this 
+cumulative frequency is the  median class-interval.
+Step 3 :      Find out the frequency  f and lower limit l of this median class.
+Step 4 :      Find the width h of the median class interval
+Step 5 :      Find the cumulative frequency C of the class preceding the median class.
+Step 6 :      Apply the formula,
+
+--- TEXT FROM PAGE 163 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Median 
+Wages (in Rs) No. of labourers
+200 – 300 3
+300 – 400 5
+400 – 500 20
+500 – 600 10
+600 – 700 6Example 1:     Find the median of the following 
+distribution :
+--- TEXT FROM PAGE 164 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Median 
+Wages 
+(in Rs)No. of 
+laboursLess 
+than type 
+cumulati
+ve 
+frequenc
+y
+200 – 300 3 3
+300 – 400 5 8 = C
+400 – 500 20 = f 28
+500 – 600 10 38
+600 – 700 6 44
+
+--- TEXT FROM PAGE 165 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Problem
+
+--- TEXT FROM PAGE 166 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Problem
+
+--- TEXT FROM PAGE 167 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Problem
+Table shows marks obtained to students in a class. Calculate mean, median and 
+Mode.
+
+--- TEXT FROM PAGE 168 ---
+Dispersion of Data
+•Dispersion of data used to understand the distribution of data . It 
+helps to understand the variation of data.
+•Range, IQR, Variance, and Standard Deviation are the methods used 
+to understand the distribution data. 
+--- TEXT FROM PAGE 169 ---
+Dispersion of Data- Range
+•The range is the easiest dispersion of data or measure of 
+variability.  The range can measure by subtracting the lowest 
+value from the massive Number . 
+•The wide range indicates high variability , and the small range 
+specifies low variability in the distribution. 
+•To calculate a range, prepare all the values in ascending order, 
+then subtract the lowest value from the highest value.
+•Range = Highest_value   – Lowest_value
+--- TEXT FROM PAGE 170 ---
+Dispersion of Data- Range
+
+--- TEXT FROM PAGE 171 ---
+Dispersion of Data- Range
+•The interquartile range (IQR) measures the spread of the middle half 
+of your data . It is the range for the middle 50% of your sample. 
+•Use the IQR to assess the variability where most of your values lie. 
+Larger values indicate that the central portion of your data spread 
+out further. 
+•Conversely, smaller values show that the middle values cluster more 
+tightly.
+--- TEXT FROM PAGE 172 ---
+Dispersion of Data- Range
+•To visualize the interquartile range, imagine dividing your data into quarters . Statisticians 
+refer to these quarters as quartiles and label them from low to high as Q1, Q2, Q3, and 
+Q4. The lowest quartile (Q1) covers the smallest quarter of values in your dataset. The 
+upper quartile (Q4) comprises the highest quarter of values. 
+•The interquartile range is the middle half of the data that lies between the upper and 
+lower quartiles . In other words, the interquartile range includes the 50% of data points 
+that are above Q1 and below Q4. The IQR is the red area in the graph below, containing 
+Q2 and Q3 (not labeled).
+
+--- TEXT FROM PAGE 173 ---
+Dispersion of Data-Range
+•When measuring variability, statisticians prefer using the interquartile range 
+instead of the full data range because extreme values and outliers affect it less . 
+Typically, use the IQR with a measure of central tendency, such as the median, to 
+understand your data’s center and spread.
+•Unlike the more familiar mean and standard deviation, the interquartile range and 
+the median are robust measures.  Outliers do not strongly influence either statistic 
+because they don’t depend on every value. Additionally, like the median, the 
+interquartile range is superb for skewed distributions.
+•IQR = Q3 – Q1
+•Equivalently, the interquartile range is the region between the 75th and 25th 
+percentile (75 – 25 = 50% of the data).
+--- TEXT FROM PAGE 174 ---
+Dispersion of Data- Range
+•Steps:
+•Step 1: Put the numbers in order.
+1, 2, 5, 6, 7, 9, 12, 15, 18, 19, 27.
+•Step 2: Find the median.
+1, 2, 5, 6, 7 , 9, 12, 15, 18, 19, 27.
+•Step 3: Place parentheses around the numbers above and below the median. 
+Not necessary statistically , but it makes Q1 and Q3 easier to spot.
+(1, 2, 5, 6, 7), 9, (12, 15, 18, 19, 27).
+•Step 4: Find Q1 and Q3
+Think of Q1 as a median in the lower half of the data and think of Q3 as a median for the 
+upper half of data.
+(1, 2, 5, 6, 7),  9, ( 12, 15, 18, 19, 27). Q1 = 5 and Q3 = 18.
+•Step 5: Subtract Q1 from Q3 to find the interquartile range .
+18 – 5 = 13.
+--- TEXT FROM PAGE 175 ---
+Dispersion of Data- Range
+IQR uses a box plot to find the outliers. ”To estimating IQR, all the values form (sort) in the ascending order else it will provide a 
+negative value, and that influences to find the outliers.”
+--- TEXT FROM PAGE 176 ---
+Dispersion of Data- Variance
+Population variance
+Sample variance
+
+--- TEXT FROM PAGE 177 ---
+Dispersion of Data- Standard Deviation
+Standard deviation is a squared root of the variance.  Low standard deviation indicates data points close to mean. 
+The normal distribution is conventional bits of help to understand the standard deviation .
+68 % of values lie within 1 standard deviation.
+95 % of values lies within 2 standard deviation.
+99.7 % of values lie within 3 standard deviation.
+
+--- TEXT FROM PAGE 178 ---
+Dispersion of Data- Standard Deviation
+Quartiles and percentiles are a measures of variation, which describes how spread out the data is.
+Quartiles
+•Quartiles are values that separate the data into four equal parts.
+•Here is a histogram of the age of all 934 Nobel Prize winners up to the year 2020, showing the quartiles:
+The quartiles (Q0,Q1,Q2,Q3,Q4) are the values that separate each 
+quarter.
+Between Q0 and Q1 are the 25% lowest values in the data. Between Q1 
+and Q2 are the next 25%. And so on.
+•Q0 is the smallest value in the data.
+•Q1 is the value separating the first quarter from the second quarter of 
+the data.
+•Q2 is the middle value (median), separating the bottom from the top 
+half.
+•Q3 is the value separating the third quarter from the fourth quarter
+•Q4 is the largest value in the data.
+--- TEXT FROM PAGE 179 ---
+Measures of Central Tendency
+•Measures of central tendency are the measures that are used 
+to describe the distribution of data using a single value. 
+•Mean, Median and Mode are the three measures of central 
+tendency.
+•Mode, Median, Mean, Range, and Standard Deviation (1.3) - YouTube
+Mean:
+•The arithmetic mean is the average of all the data points.
+•If there are n number of observations and xi is the ith 
+observation, then mean is:
+
+--- TEXT FROM PAGE 180 ---
+Measures of Central Tendency
+Mean:
+•Eg: Consider the data frame below that has the names of seven employees and 
+their salaries. To find the mean or the average salary of the employees, you can use 
+the mean() functions in Python.
+
+--- TEXT FROM PAGE 181 ---
+Measures of Central Tendency
+Median:
+Median is the middle value that divides the data into two equal parts once 
+it sorts the data in ascending order.
+If the total number of data points (n) is odd, the median is the value at 
+position (n+1)/2.
+When the total number of observations (n) is even, the median is the 
+average value of observations at n/2 and (n+2)/2 positions.
+The median() function in Python can help you find the median value of a 
+column. From the above data frame, you can find the median salary as:
+
+--- TEXT FROM PAGE 182 ---
+Measures of Central Tendency
+Mode:
+The mode is the observation (value) that occurs most frequently in 
+the data set. There can be over one mode in a dataset.
+Given below are the heights of students (in cm) in a class:
+155, 157, 160, 159, 162, 160, 161, 165, 160, 158
+Mode = 160 cm.
+The mode salary from the data frame can be calculated as:
+
+--- TEXT FROM PAGE 183 ---
+Variance and Standard Deviation
+•Variance is used to measure the variability in the data from 
+the mean. 
+•Consider the below dataset.
+
+--- TEXT FROM PAGE 184 ---
+Variance and Standard Deviation
+•Standard deviation in statistics is the square root of the variance. Variance and 
+standard deviation represent the measures of fit, meaning how well the mean 
+represents the data.To calculate the variance of the Grade, use the following:
+
+--- TEXT FROM PAGE 185 ---
+Variance and Standard Deviation
+•You can find the standard deviation using the std() function 
+in Python.
+
+--- TEXT FROM PAGE 186 ---
+Range and Interquartile Range
+Range:
+The Range in statistics is the difference between the maximum and 
+the minimum value of the dataset.
+
+--- TEXT FROM PAGE 187 ---
+Range and Interquartile Range
+Interquartile Range (IQR) :
+The IQR is a measure of the distance between the 1st quartile (Q1) 
+and 3rd quartile (Q3).
+Percentiles (1.7) - YouTube
+
+--- TEXT FROM PAGE 188 ---
+Skewness and Kurtosis
+Skewness:
+Skewness measures the shape of the distribution. A distribution is symmetrical when the proportion of 
+data at an equal distance from the mean (or median) is equal. If the values extend to the right, it is 
+right-skewed, and if the values extend left, it is left-skewed.
+Skewness And Kurtosis And Moments | What Is Skewness And Kurtosis? | Statistics | Simplilearn - Yo
+uTube
+
+--- TEXT FROM PAGE 189 ---
+Skewness and Kurtosis
+Kurtosis:
+Kurtosis in statistics is used to check whether the tails of a given 
+distribution have extreme values. It also represents the shape of a 
+probability distribution.
+
+--- TEXT FROM PAGE 190 ---
+Gaussian Distribution
+•In statistics and probability, Gaussian (normal) distribution is a popular continuous 
+probability distribution for any random variable. It is characterized by 2 parameters (mean μ 
+and standard deviation σ). Many natural phenomena follow a normal distribution, such as 
+the heights of people and IQ scores.
+•The Normal Distribution and the 68-95-99.7 Rule (5.2) - YouTube
+
+--- TEXT FROM PAGE 191 ---
+Properties of Gaussian Distribution
+•The mean, median, and mode are the same
+•It has a symmetrical bell shape
+•68% data lies within 1 standard deviation of the mean
+•95% data lie within 2 standard deviations of the mean
+•99.7% of the data lie within 3 standard deviations of the 
+mean
+--- TEXT FROM PAGE 192 ---
+Gaussian Distribution
+
+--- TEXT FROM PAGE 193 ---
+Central Limit Theorem
+•According to the central limit theorem, given a population with mean as μ and standard 
+deviation as σ, if you take large random samples from the population, then the distribution of 
+the sample means will be roughly normally distributed, irrespective of the original population 
+distribution.
+•Rule of Thumb: For the central limit theorem to hold true, the sample size should be greater 
+than or equal to 30.
+•Central limit theorem - YouTube
+
+--- TEXT FROM PAGE 194 ---
+Statistical Inference 
+Statistical Inference is defined as the procedure of analyzing the result and making conclusions from data 
+based on random variation.  
+The two applications of statistical inference are  hypothesis testing and confidence interval. 
+Statistical inference is the technique of making decisions about the parameters of a population that relies on random 
+sampling. It enables us to assess the relationship between dependent and independent variables.
+The components used for making the statistical inference are:
+•Sample Size
+•Variability in the sample
+•Size of the observed difference
+Confidence interval. 
+a range of values so defined that there is a specified probability that the value of a parameter lies within 
+it.
+--- TEXT FROM PAGE 195 ---
+Steps in Testing for Statistical Significance
+1) State the Research Hypothesis
+2) State the Null Hypothesis
+3) Select a probability of error level (alpha 
+level)
+4) Select and compute the test for statistical 
+significance
+5) Interpret the results Statistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 196 ---
+1) State the Research Hypothesis
+•A research hypothesis states the expected relationship between two variables . It 
+may be stated in general terms, or it may include dimensions of direction and 
+magnitude . For example,
+•General: The length of the job training program is related to the rate of job 
+placement of trainees.
+•Direction:  The longer the training program, the higher the rate of job placement 
+of trainees.
+    Magnitude: Longer training programs will place twice as many trainees into jobs 
+as shorter programs.
+    General: Graduate Assistant pay is influenced by gender.
+    Direction: Male graduate assistants are paid more than female graduate 
+assistants.
+    Magnitude: Female graduate assistants are paid less than 75% of what male 
+graduate assistants are paid.Statistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 197 ---
+2) State the Null Hypothesis
+•A null hypothesis usually states that there is no relationship 
+between the two variables . For example,
+•There is no relationship between the length of the job training 
+program and the rate of job placement of trainees.
+•Graduate assistant pay is not influenced by gender.
+•Researchers use a null hypothesis in research because it is easier to 
+disprove a null hypothesis than it is to prove a research hypothesisStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 198 ---
+•Even in the best research project, there is always a possibility (hopefully a small 
+one) that the researcher will make a mistake regarding the relationship between 
+the two variables. There are two possible mistakes or errors. The first is called a 
+Type I error . This occurs when the researcher assumes that a relationship exists 
+when in fact the evidence is that it does not . In a Type I error, the researcher 
+should accept the null hypothesis and reject the research hypothesis, but the 
+opposite occurs. The probability of committing a Type I error is called alpha. 
+•    The second is called a Type II error . This occurs when the researcher assumes 
+that a relationship does not exist when in fact the evidence is that it does. In a 
+Type II error, the researcher should reject the null hypothesis and accept the 
+research hypothesis, but the opposite occurs. The probability of committing a 
+Type II error is called beta . 3) TYPE I AND TYPE II ERRORSStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 199 ---
+In this example, which type of error would you prefer to commit?
+    Research Hypothesis : The new drug is better at treating heart attacks than the 
+old drug
+    Null Hypothesis : The new drug is no better at treating heart attacks than the old 
+drug
+    If a Type I error is committed, then the new drug is assumed to be better when it 
+really is not (the null hypothesis should be accepted, but it is rejected). People may 
+be treated with the new drug, when they would have been better off with the old 
+one.
+    If a Type II error is committed, then the new drug is assumed to be no better 
+when it really is better (the null hypothesis should be rejected, but it is accepted). 
+People may not be treated with the new drug, although they would be better off 
+than with the old one. 3) TYPE I AND TYPE II ERRORSStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 200 ---
+4) SELECT A PROBABILITY OF ERROR LEVEL (ALPHA LEVEL)
+Researchers generally specify the probability of committing a Type I error that they 
+are willing to accept, i.e., the value of alpha . 
+In the social sciences , most researchers select an alpha=.05. This means that they 
+are willing to accept a probability of 5% of making a Type I error, of assuming a 
+relationship between two variables exists when it really does not. 
+In research involving public health , however, an alpha of .01 is not unusual. 
+Researchers do not want to have a probability of being wrong more than 0.1% of the 
+time, or one time in a thousand .  If the relationship between the two variables is 
+strong (as assessed by a Measure of Association), and the level chosen for alpha is 
+.05, then moderate or small sample sizes will detect it. As relationships get weaker, 
+however, and/or as the level of alpha gets smaller, larger sample sizes will be 
+needed for the research to reach statistical significance. 3) TYPE I AND TYPE II ERRORSStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 201 ---
+Hypothesis Testing
+•Hypothesis testing is a statistical analysis to make decisions using 
+experimental data. It allows you to statistically back up some findings 
+you have made in looking at the data. In hypothesis testing, you make 
+a claim and the claim is usually about population parameters such as 
+mean, median, standard deviation, etc.
+•The assumption made for a statistical test is called the null hypothesis 
+(H0).
+•The Alternative hypothesis (H1) contradicts the null hypothesis stating 
+that the assumptions do not hold true at some level of significance.
+•Hypothesis testing lets you decide to either reject or retain a null 
+hypothesis.
+Example: H0: The average BMI of boys and girls in a class is the same
+•    H1: The average BMI of boys and girls in a class is not the same
+hypothesis testing statistics simplilearn  - YouTube
+--- TEXT FROM PAGE 202 ---
+Hypothesis Testing
+•To determine whether a finding is statistically significant, 
+you need to interpret the p-value. It is common to 
+compare the p-value to a threshold value called the 
+significance level.
+•It often sets the level of significance to 5% or 0.05.
+•If the p-value > 0.05 - Accept the null hypothesis.
+•If the p-value < 0.05 - Reject the null hypothesis.
+Some popular hypothesis tests are:
+•Chi-square test
+•T-test
+•Z-test
+•Analysis of Variance (ANOVA)
+--- TEXT FROM PAGE 203 ---
+Statistical learning 
+•Statistical learning theory is a framework for machine learning that draws from 
+statistics and functional analysis .
+•It deals with finding a predictive function based on the data presented . 
+•The main idea in statistical learning theory is to build a model that can draw 
+conclusions from data and make predictions .
+•Statistical learning theory has led to successful applications in fields such as  co
+mputer vision , speech recognition , and bioinformatics .
+--- TEXT FROM PAGE 204 ---
+Statistical learning 
+•The goals of learning are understanding and prediction. Learning falls into many categories, 
+including supervised learning , unsupervised learning ,  and reinforcement learning .
+•From the perspective of statistical learning theory, supervised learning is best understood.
+•Supervised learning involves learning from a training set  of data. Every point in the training is an 
+input-output pair, where the input maps to an output.
+•The learning problem consists of inferring the function that maps between the input and the 
+output, such that the learned function can be used to predict the output from future input.
+--- TEXT FROM PAGE 205 ---
+Difference between Statistical Learning & 
+Machine Learning
+•Both methods are data dependent . However, Statistical Learning relies on rule-based 
+programming ; it is formalized in the form of relationship between variables, where 
+Machine Learning learns from data without explicitly programmed instructions.
+•Statistical Learning is based on a smaller dataset with a few attributes, compared to 
+Machine Learning where it can learn from billions of observations and attributes.
+•Statistical Learning operates on assumptions , such as normality, no multi-collinearity, 
+homoscedasticity, etc. when Machine Learning is not as assumptions dependent and in 
+most of the cases ignores them.
+--- TEXT FROM PAGE 206 ---
+Difference between Statistical Learning & 
+Machine Learning
+•Statistical Learning is mostly about inferences , most of the idea is generated from 
+the sample, population, and hypothesis, in comparison to Machine Learning which 
+emphasizes predictions , supervised learning, unsupervised learning, and semi-
+supervised learning.
+•Statistical Learning is math intensive which is based on the coefficient estimator 
+and requires a good understanding of your data. On the other hand, Machine 
+Learning identifies patterns from your dataset through the iterations which 
+require a way less of human effort
+--- TEXT FROM PAGE 207 ---
+Feature Representation
+•Representation learning is a very important aspect of machine learning which 
+automatically discovers the feature patterns in the data .
+•When the machine is provided with the data, it learns the representation itself 
+without any human intervention . 
+•The goal of representation learning is to train machine learning algorithms to 
+learn useful representations , such as those that are interpretable, incorporate 
+latent features, or can be used for transfer learning.
+--- TEXT FROM PAGE 208 ---
+Feature representation
+•Assume you’re developing a machine-learning algorithm to predict dog breeds based on 
+pictures.
+•Because image data provides all of the answers, the engineer must rely heavily on it when 
+developing the algorithm.
+•Each observation or feature in the data describes the qualities of the dogs .
+•The machine learning system that predicts the outcome must comprehend how each 
+attribute interacts with other outcomes  such as Pug, Golden Retriever, and so on.
+--- TEXT FROM PAGE 209 ---
+Feature representation
+•As a result, if there is any noise or irregularity in the input, the result can be 
+drastically different, which is a risk with most machine learning algorithms.
+•The majority of machine learning algorithms have only a basic 
+understanding of the data. So in such cases, the solution is to provide a more 
+abstract representation of data .
+•It’s impossible to tell which features should be extracted for many tasks. 
+This is where the concept of representation learning takes shape.
+--- TEXT FROM PAGE 210 ---
+Representation Learning
+•Representation learning is a class of machine learning approaches that allow a 
+system to discover the representations required for feature detection or 
+classification from raw data. 
+•The requirement for manual feature engineering is reduced by allowing a 
+machine to learn the features and apply them  to a given activity.
+•Representation learning works by reducing high-dimensional data to low-
+dimensional data , making it easier to discover patterns and anomalies while 
+also providing a better understanding of the data’s overall behaviour
+--- TEXT FROM PAGE 211 ---
+ Feature Extraction
+•Feature extraction is a part of the dimensionality reduction process , in which, an 
+initial set of the raw data is divided and reduced to more manageable groups. 
+•The most important characteristic of these large data sets  is that they have a large 
+number of variables.
+•These variables require a lot of computing resources  to process. So Feature 
+extraction helps  to get the best feature  from those big data sets by selecting  and 
+combining variables  into features, thus, effectively reducing the amount of data.
+--- TEXT FROM PAGE 212 ---
+Why Feature Extraction is Useful?
+•The technique of extracting the features is useful when you have a large data set 
+and need to reduce the number of resources without losing any important or 
+relevant information.
+•Feature extraction helps to reduce the amount of redundant data from the data 
+set.
+--- TEXT FROM PAGE 213 ---
+Applications of Feature Extraction
+•Bag of Words- Bag-of-Words  is the most used technique for natural language processing.
+•In this process they  extract the words or the features from a sentence, document, website,  
+etc. and then they classify them into the frequency of use .
+•Image Processing  –Image processing is one of the best and most interesting domain.
+•In this domain basically you will start playing with your images in order to understand them. 
+So here we use many techniques which includes feature extraction as well and algorithms to 
+detect features such as shaped, edges, or motion in a digital image or video to process them.
+--- TEXT FROM PAGE 214 ---
+Applications of Feature Extraction
+•Auto-encoders: The main  purpose of the auto-encoders  is 
+efficient data coding  which is unsupervised in nature. 
+•So Feature extraction procedure is applicable here to identify 
+the key features  from the data to code by learning from the 
+coding of the original data set to derive new ones .
+
+--- CONTENT FROM FILE: ml mod1.pdf ---
+
+
+--- TEXT FROM PAGE 1 ---
+Machine Learning
+1Presentation Material
+Department of Computer Science & Engineering (AI & ML)
+Course Code:  23AM3501 Semester:  V
+Course Title:  Machine Learning Year:  2025
+--- TEXT FROM PAGE 2 ---
+MODULE 1
+Syllabus
+Well posed learning problems, Designing a Learning system. Introduction to 
+AI, Machine learning and Deep learning with applications. Types of learning: 
+supervised, unsupervised  and reinforcement learning. Perspective and 
+Issues in Machine Learning. Settings of the learning problem.
+Classical paradigm of solving learning problems, The learning problems--
+classes and types of learning, fundamental of statistical learning and its 
+framework. Introduction to feature representation and extraction.
+2 Department of Computer Science & Engineering Course Name & Course Code
+--- TEXT FROM PAGE 3 ---
+•Learning - improve automatically with experience
+•Using past experiences to improve future  performanceWhat is Learning?
+--- TEXT FROM PAGE 4 ---
+How we learn?
+▪Rote Learning (memorization)
+▪Memorizing things without knowing the concept/ logic  behind them
+▪Passive Learning (instructions)
+▪Learning from a teacher/expert.
+▪Analogy (experience)
+▪Learning new things from our past experience.
+▪Inductive Learning (experience)
+▪On the basis of past experience formulating a generalized  concept.
+▪Deductive Learning
+▪Deriving new facts from past facts.
+--- TEXT FROM PAGE 5 ---
+Introduction to AI, ML and DL
+Course Name & Course Code Department of Computer Science & Engineering 5
+
+--- TEXT FROM PAGE 11 ---
+What is AI?
+Course Name & Course Code Department of Computer Science & Engineering 11
+--- TEXT FROM PAGE 12 ---
+Types of AI
+AI-1 & 20AM2401 Department of Computer Science & Engineering 12
+--- TEXT FROM PAGE 13 ---
+Type-1 : Based on Capabilities
+1. Weak AI or Narrow AI:
+•Narrow AI is a type of AI which is able to perform a 
+dedicated task with intelligence . The most common and 
+currently available AI is Narrow AI in the world of 
+Artificial Intelligence.
+•Narrow AI cannot perform beyond its field or limitations , 
+as it is only trained for one specific task . Hence it is also 
+termed as weak AI. Narrow AI can fail in unpredictable 
+ways if it goes beyond its limits.
+•Apple Siriis  a good example of Narrow AI, but it operates 
+with a limited pre-defined range of functions.
+•IBM's Watson supercomputer also comes under Narrow 
+AI, as it uses an Expert system approach combined with 
+Machine learning and natural language processing.
+•Some Examples of Narrow AI are playing chess, 
+purchasing suggestions on e-commerce site, self-driving 
+cars, speech recognition, and image recognition .
+AI-1 & 20AM2401 Department of Computer Science & Engineering 13
+--- TEXT FROM PAGE 14 ---
+Type-1 : Based on Capabilities
+AI-1 & 20AM2401 Department of Computer Science & Engineering 142. General AI:
+•General AI is a type of intelligence which could 
+perform any intellectual task with efficiency 
+like a human .
+•The idea behind the general AI to make such a 
+system which could be smarter and think like 
+a human by its own .
+•Currently, there is no such system exist which 
+could come under general AI and can perform 
+any task as perfect as a human.
+•The worldwide researchers are now focused 
+on developing machines with General AI.
+•As systems with general AI are still under 
+research, and it will take lots of efforts and 
+time to develop such systems.
+--- TEXT FROM PAGE 15 ---
+Type-1 : Based on Capabilities
+AI-1 & 20AM2401 Department of Computer Science & Engineering 153. Super AI:
+•Super AI is a level of Intelligence of 
+Systems at which machines could surpass 
+human intelligence, and can perform any 
+task better than human with cognitive 
+properties.  It is an outcome of general AI.
+•Some key characteristics of strong AI 
+include capability include the ability to 
+think, to reason,solve the puzzle, make 
+judgments, plan, learn, and communicate 
+by its own .
+•Super AI is still a hypothetical concept of 
+Artificial Intelligence. Development of such 
+systems in real is still world changing task.
+
+--- TEXT FROM PAGE 16 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 161. Reactive Machines
+•Purely reactive machines are the most 
+basic types of Artificial Intelligence.
+•Such AI systems do not store memories or 
+past experiences  for future actions.
+•These machines only focus on current 
+scenarios  and react on it as per possible 
+best action.
+•IBM's Deep Blue system is an example of 
+reactive machines.
+•Google's AlphaGo is also an example of 
+reactive machines.
+--- TEXT FROM PAGE 17 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 172. Limited Memory
+•Limited memory machines can store 
+past experiences  or some data for a 
+short period of time.
+•These machines can use stored data for 
+a limited time period only.
+•Self-driving cars are one of the best 
+examples of Limited Memory systems. 
+These cars can store recent speed of 
+nearby cars, the distance of other cars, 
+speed limit, and other information to 
+navigate the road .
+--- TEXT FROM PAGE 18 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 183. Theory of Mind
+•Theory of Mind AI should understand 
+the human emotions, people, beliefs, 
+and be able to interact  socially like 
+humans.
+•This type of AI machines are still not 
+developed,  but researchers are making 
+lots of efforts and improvement for 
+developing such AI machines.
+--- TEXT FROM PAGE 19 ---
+Type-2 : Based on functionality
+AI-1 & 20AM2401 Department of Computer Science & Engineering 194. Self-Awareness
+•Self-awareness AI is the future of AI . These 
+machines will be super intelligent , and will 
+have their own consciousness, sentiments, 
+and self-awareness.
+•These machines will be smarter than 
+human mind .
+•Self-Awareness AI does not exist in reality 
+still and it is a hypothetical concept .
+•If the machine learns to examine , 
+investigate and identify ways to 
+improve its own design and functions 
+and update itself into smarter and 
+robust pieces
+--- TEXT FROM PAGE 20 ---
+AI System
+•An AI system is composed of an agent and its environment . 
+•The agents act in their environment. 
+•The environment may contain other agents.
+20
+ AI-1 & 20AM2401 Department of Computer Science & Engineering
+--- TEXT FROM PAGE 21 ---
+Applications of AI
+Course Name & Course Code Department of Computer Science & Engineering 21
+--- TEXT FROM PAGE 22 ---
+https://medium.com/curai-tech/the-science-of-assisting-medical-diagnosis-from-expert-systems-to-machine-learned-models-cc2ef0b03098
+--- TEXT FROM PAGE 24 ---
+20AM3602
+Components of Expert Systems
+User interface (UI)
+Users interact with interactive UI. The UI will take all the parameters and pass the 
+information to the inference engine . After computing the result from the user's input, 
+UI then shows the result on the screen .
+Inference engine
+The mind of the expert system has all the predefined rules to use the information 
+from the knowledge base . It takes user input queries from the user interface and 
+applies knowledge facts and rules . It can also deduce the problem to find a solution. 
+Two strategies are used to find the answer to the problem:
+•Forward chaining: It uses rules of inference and data to deduce more rules until it 
+comes to a conclusion . And adds new information to its database for future 
+problems. It moves its reasoning toward the goal. Its approach can be called data-
+driven reasoning .
+•Backward chaining : It works its way back from the goal . So basically, it does the 
+backtracking from the goal state to the present state. It is goal-driven reasoning. As 
+the goal is already known, it becomes easy to use rules of inference to find the 
+solution.
+--- TEXT FROM PAGE 25 ---
+20AM3602
+Components of Expert Systems
+Knowledge base
+It is the database where experts' knowledge is stored . Knowledge engineers gather 
+knowledge from the experts and keep it in the knowledge base. Knowledge can be 
+heuristic or factual :
+•Heuristic knowledge is disordered information in nature.
+•Factual knowledge is based on facts that are proven and widely accepted.
+Explanation base
+It is the optional component that shows the user the explanation of the solution. It shows 
+the reason why it suggests the proposed solution.
+--- TEXT FROM PAGE 35 ---
+Where we are?
+
+--- TEXT FROM PAGE 36 ---
+Well posed learning problems
+--- TEXT FROM PAGE 37 ---
+Well posed learning problems
+•Well-Posed Learning Problems
+▪Learning is broadly defined as any computer program that  improves its performance 
+at some task through experience.
+▪Definition: Machine Learning
+•A computer program is said to learn from experience E  with respect to some class 
+of tasks T and performance  measure P, if its performance at tasks in T, as measured 
+ by P, improves with experience E.
+--- TEXT FROM PAGE 38 ---
+Ex1: A checkers learning problem
+•Task T - Playing checkers
+•Performance  Measure  P - Percentage  of  games won against 
+opponent
+•Training Experience  E - Playing  practice  games against itself
+
+--- TEXT FROM PAGE 39 ---
+Checkers Board
+
+--- TEXT FROM PAGE 40 ---
+Ex2: A handwriting recognition learning  problem
+▪Task T: recognizing and classifying handwritten words  within images
+▪Performance measure P: percent of words correctly  classified
+▪Training experience E:
+•a database of handwritten  words with given  classifications
+
+--- TEXT FROM PAGE 41 ---
+Ex3: A robot driving learning problem
+▪T: driving on public 4-lane highways using vision sensors
+▪P: average distance traveled before an error (as judged  by human overseer)
+▪E: a sequence of images and steering commands  recorded by observing a 
+human driver
+
+--- TEXT FROM PAGE 42 ---
+Designing a Learning system
+--- TEXT FROM PAGE 43 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 44 ---
+Problem Description
+
+--- TEXT FROM PAGE 46 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 47 ---
+Choosing a training experience
+
+--- TEXT FROM PAGE 48 ---
+Choosing a training experience
+
+--- TEXT FROM PAGE 49 ---
+Partial Design of Checkers Learning  Program
+
+--- TEXT FROM PAGE 50 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 51 ---
+Choosing the Target Function
+
+--- TEXT FROM PAGE 52 ---
+Choosing the Target Function (1)
+
+--- TEXT FROM PAGE 53 ---
+Choosing the Target Function (3)
+
+--- TEXT FROM PAGE 54 ---
+Choosing the Target Function (4)
+
+--- TEXT FROM PAGE 55 ---
+Choosing the Target Function (5)
+▪V(b) for an arbitrary board state b in B
+•if b is a final board state that is won, then V(b) = 100
+•   …. is lost, then V(b) = -100 , 
+•   … is drawn, then V(b) = 0
+•if b is not a final state , then V(b) = V(b’),
+•where b' is the best final board state that can be achieved
+•starting from b and playing optimally until the end of the game
+▪V(b) gives a recursive definition for board state b
+▪Not usable because not efficient to compute except is first three  trivial cases
+▪V is a nonoperational definition
+--- TEXT FROM PAGE 56 ---
+Choosing the Target Function (6)
+▪Goal of learning is to discover an operational description of V
+▪Learning the target function is often called function  approximation
+▪Approximated function is Referred to as Vˆ
+--- TEXT FROM PAGE 57 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 58 ---
+Choosing a Representation for the  Target function
+
+--- TEXT FROM PAGE 59 ---
+Partial Design of Checkers Learning  Program
+
+--- TEXT FROM PAGE 60 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 62 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 63 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 64 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 65 ---
+Choosing a Function Approximation  Algorithm
+
+--- TEXT FROM PAGE 66 ---
+Designing a learning system
+
+--- TEXT FROM PAGE 67 ---
+The final design
+
+--- TEXT FROM PAGE 68 ---
+The final design
+
+--- TEXT FROM PAGE 69 ---
+Summary of final design
+
+--- TEXT FROM PAGE 70 ---
+Summary of choices in 
+ designing the 
+checkers  learning 
+program
+--- TEXT FROM PAGE 71 ---
+Traditional  ApproachTraditional  Approach
+--- TEXT FROM PAGE 72 ---
+ML can help to human to learn
+
+--- TEXT FROM PAGE 73 ---
+Why Machine Learning?
+
+--- TEXT FROM PAGE 74 ---
+What is Machine Learning?
+▪General definition:
+•Machine Learning is the field of study that gives computers  the ability to learn without 
+being   explicitly programmed.  Arthur Samuel, 1959
+▪And a more engineering-oriented one:
+•A computer program is said to learn  from experience E
+•with respect to some task T and  some performance measure P ,
+•if its performance on T, as measured by P , improves with  experience E .
+•Tom Mitchell, 1997
+--- TEXT FROM PAGE 75 ---
+What is Machine Learning
+▪The process of learning begins with:
+•observations or data, such as examples,
+•direct experience, or instruction, in order to look for  patterns in data
+•and make better decisions in the future based on the  examples that we provide .
+▪The primary aim is to allow the computers learn automatically  without human 
+intervention or  assistance and adjust actions  accordingly .
+--- TEXT FROM PAGE 80 ---
+Cheat sheet helps you to choose thr right algorithm from designer of predictive analytics model.
+Designer Supports – 2 types of Components – Classic  Prebuilt Component and custom component
+--- TEXT FROM PAGE 85 ---
+Supervised Learning - Classification
+
+--- TEXT FROM PAGE 89 ---
+Unsupervised  Learning-Clustering
+
+--- TEXT FROM PAGE 94 ---
+Reinforcement Learning
+--- TEXT FROM PAGE 96 ---
+Difference -Types of Machine Learning
+Supervised Learning Unsupervised Learning Reinforcement Learning
+•Make the Machine to Learn 
+Explicitly
+•Data with Clearly Defined Output is 
+given
+•Predict Outcome or Future•Machine understands the Data
+•Evaluation is qualitative or 
+Indirect
+•Does not Predicted anything 
+specific•An Approach to AI
+•Reward based Learning
+•Machine learns how to act 
+in a certain environment
+The Input data or training data 
+consists of predetermined labelled 
+datasets consists of data related to 
+independent and response variables 
+(labeled). E.g. True/False, 
+Positive/Negative, Spam/Not Spam etc. The training data consists of 
+unlabeled datasets (unlabeled). The algorithm is trained to 
+map action to situation so 
+that the reward or feedback 
+signal is maximized. 
+Models involve designing the function 
+or a classifier. These models are 
+trained using some of algorithms like: 
+Classification and Regression to 
+properly tune (parameter values are 
+adjusted) to achieve a suitable level of 
+accuracy.Models involve designing a 
+classifier  by deducing existing 
+patterns or cluster in the training 
+datasets.
+The models are trained using 
+some of algorithms like: 
+Clustering and Dimensionality 
+ReductionModels involve designing  a 
+classifier that is not 
+programmed directly to 
+choose the action, but 
+instead trained to find the 
+most rewarding actions by 
+trial and error.InputTraining
+Output
+InputOutput
+InputOutputRewards
+--- TEXT FROM PAGE 97 ---
+ML – Types  of Learning
+
+--- TEXT FROM PAGE 98 ---
+ML – Types of Learning
+--- TEXT FROM PAGE 99 ---
+Why is ML is Important?
+▪Some tasks cannot be defined well, except by  examples (e.g., recognizing  people).
+▪Relationships and correlations can be hidden within large  amounts of data. Machine 
+Learning/Data Mining may be  able  to find these relationships.
+▪The amount of knowledge available about certain tasks  might be too large for explicit 
+encoding by humans (e.g.,  medical diagnostic).
+▪Environments  change over time.
+▪New knowledge about tasks is constantly being  discovered  by humans. 
+▪It may be difficult to  continuously  re-design systems “by hand”.
+--- TEXT FROM PAGE 100 ---
+Skills required for ML Engineer
+1.Mathematical Skills
+•Probability, Statistics, Linear Algebra, Calculus
+2.Programming  Skills
+•Coding, Algorithms, DS, OOPs
+•Python, R, Matlab, Java
+3.Data Engineering Skills
+•Data Preprocessing, Analysis, Visualization
+4.Knowledge of ML algorithms
+•Shallow and Deep learning
+•Supervised, Semi-Supervised, Unsupervised, Reinforcement
+5.Knowledge of ML Frameworks
+•SciKit Learn, Tensorflow, Caffe, Theano, Spark, …. many more
+--- TEXT FROM PAGE 101 ---
+In summary, ML is great for:
+▪Problems for which existing solutions require a lot of  hand-tuning or long lists of 
+rules: one Machine Learning  algorithm can often simplify code and perform better.
+▪Complex problems for which there is no good solution at  all using a traditional 
+approach: the best Machine  Learning techniques can find a solution.
+▪Fluctuating environments : a Machine Learning system  can adapt to new data.
+▪Getting insights about complex problems and large  amounts of data.
+--- TEXT FROM PAGE 102 ---
+Some issues of Machine Learning
+▪What algorithms can approximate functions well and when?
+▪How does number of training examples influence accuracy?
+▪How does complexity of hypothesis representation impact it?
+▪How does noisy data influence accuracy?
+▪What are the theoretical limits of learnability?
+▪How can prior knowledge of learner help?
+▪What clues can we get from biological learning systems?
+▪How can systems alter their own representations?
+--- TEXT FROM PAGE 108 ---
+Learning rate  is a hyper-parameter that controls the 
+weights of our neural network with respect to the loss 
+gradient. It defines how quickly the neural network updates 
+the concepts it has learned.
+A desirable learning rate is low enough that the network 
+converges to something useful, but high enough that it can 
+be trained in a reasonable amount of time.
+Smaller learning rates require more training epochs 
+(requires more time to train) due to the smaller changes 
+made to the weights in each update, whereas larger 
+learning rates result in rapid changes and require fewer 
+training epochs.   However, larger learning rates often result 
+in a sub-optimal final set of weights.ANN
+--- TEXT FROM PAGE 109 ---
+Learning rate  is a hyper-parameter that controls the weights of our neural network with respect to the loss gradient. It defines how quickly the neural network updates 
+the concepts it has learned.
+A desirable learning rate is low enough that the network converges to something useful, but high enough that it can be trained in a reasonable amount of time.
+             
+
+--- TEXT FROM PAGE 110 ---
+While changing the values of ‘w’, there is no way we can shift the origin of the activation 
+function, i.e., the sigmoid function. On changing the values of ‘w’, only the steepness of 
+the curve will change. There is only one way to shift the origin and that is to include 
+bias ‘b’.Bias (ANN)
+--- TEXT FROM PAGE 111 ---
+Bias (ANN)
+On keeping the value of weight ‘w’ fixed and varying the value of bias ‘b’, we will get the graph below:
+
+--- TEXT FROM PAGE 132 ---
+Dataset: MNIST Digits
+
+--- TEXT FROM PAGE 133 ---
+Visual Object Categorization
+We are given categories for these images:                                                                                                                
+            What are these?
+•A classification problem: predict category y based on image x.
+•Little chance to “hand-craft” a solution, without learning.
+•Applications: robotics, HCI, web search (a real image Google...) 
+--- TEXT FROM PAGE 134 ---
+•Image ClassificationApplications
+
+--- TEXT FROM PAGE 135 ---
+Applications
+
+--- TEXT FROM PAGE 136 ---
+Applications
+
+--- TEXT FROM PAGE 137 ---
+Applications
+
+--- TEXT FROM PAGE 138 ---
+Applications
+•Photo tagging
+
+--- TEXT FROM PAGE 139 ---
+Applications
+
+--- TEXT FROM PAGE 140 ---
+Applications
+▪Segment customers and find the best marketing strategy for  each group
+▪Recommend products for each client based on what similar  clients bought
+▪Detect which transactions are likely to be fraudulent
+▪Predict next year’s revenue
+▪Learning from medical records which treatments are most  effective.
+▪Personal software assistants learning the evolving interests of  their users in order to highlight relevant 
+stories
+▪ from online  newspapers
+▪Autonomous driving
+▪Speech Recognition
+--- TEXT FROM PAGE 141 ---
+Applications
+▪Self Customizing programs - houses learning to optimize  energy costs based on particular usage patterns of
+ their  occupants
+--- TEXT FROM PAGE 143 ---
+Areas/Disciplines influence ML
+
+--- TEXT FROM PAGE 144 ---
+Perspective and Issues in 
+Machine Learning
+--- TEXT FROM PAGE 145 ---
+Perspective in ML
+
+--- TEXT FROM PAGE 146 ---
+Issues in ML
+
+--- TEXT FROM PAGE 147 ---
+Issues in ML
+
+--- TEXT FROM PAGE 148 ---
+Issues in ML
+
+--- TEXT FROM PAGE 149 ---
+Summary
+
+--- TEXT FROM PAGE 150 ---
+Summary
+
+--- TEXT FROM PAGE 151 ---
+Summary
+
+--- TEXT FROM PAGE 152 ---
+Text and Reference Books
+
+--- TEXT FROM PAGE 153 ---
+Use of Statistics in Machine Learning
+•Asking questions about the data
+•Cleaning and preprocessing the data
+•Selecting the right features
+•Model evaluation
+•Model prediction
+--- TEXT FROM PAGE 154 ---
+Population and Sample
+Population :
+•In statistics, the population comprises all observations (data 
+points) about the subject under study.
+•An example of a population is studying the voters in an 
+election. In the 2019 Lok Sabha elections, nearly 900 million 
+voters were eligible to vote in 543 constituencies.
+--- TEXT FROM PAGE 155 ---
+Population and Sample
+Sample:
+In statistics, a sample is a subset of the population. It is a 
+small portion of the total observed population.
+An example of a sample is analyzing the first-time voters 
+for an opinion poll.
+--- TEXT FROM PAGE 156 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+How to calculate median for an even number of values?
+Example:
+9, 8, 5, 6, 3, 4
+Arrange values in order
+3, 4, 5, 6, 8, 9
+Add 2 middle values and calculate their mean.
+Median  = 5+6/2
+Median  = 5.5
+--- TEXT FROM PAGE 157 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+There are various ways to measure the central tendency of data. The most common and 
+most effective numerical measure of the data is 
+•(arithmetic) mean..
+•Median
+•Mode
+--- TEXT FROM PAGE 158 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+Arithmetic mean
+Weighted mean
+
+--- TEXT FROM PAGE 159 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Measuring the Central Tendency
+Mode : Most frequently occurring value in the dataset.
+--- TEXT FROM PAGE 160 ---
+https://www.geeksforgeeks.org/mean-median-and-mode-of-grouped-data/Measuring the Central Tendency (Mean)
+Mean= (f ∑i.xi)/ f∑i = 1100/50 = 22
+ 
+--- TEXT FROM PAGE 161 ---
+https://www.aplustopper.com/calculate-median-grouped-frequency-distribution/Median Calculation of Grouped Frequency Distribution
+
+--- TEXT FROM PAGE 162 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Median 
+Working rule to find median
+Step 1:       Prepare a table containing less than type cumulative frequency with the help of 
+given frequencies.
+Step 2 :      Find out the cumulative frequency to which  N/2 belongs. Class-interval of this 
+cumulative frequency is the  median class-interval.
+Step 3 :      Find out the frequency  f and lower limit l of this median class.
+Step 4 :      Find the width h of the median class interval
+Step 5 :      Find the cumulative frequency C of the class preceding the median class.
+Step 6 :      Apply the formula,
+
+--- TEXT FROM PAGE 163 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Median 
+Wages (in Rs) No. of labourers
+200 – 300 3
+300 – 400 5
+400 – 500 20
+500 – 600 10
+600 – 700 6Example 1:     Find the median of the following 
+distribution :
+--- TEXT FROM PAGE 164 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Median 
+Wages 
+(in Rs)No. of 
+laboursLess 
+than type 
+cumulati
+ve 
+frequenc
+y
+200 – 300 3 3
+300 – 400 5 8 = C
+400 – 500 20 = f 28
+500 – 600 10 38
+600 – 700 6 44
+
+--- TEXT FROM PAGE 165 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Problem
+
+--- TEXT FROM PAGE 166 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Problem
+
+--- TEXT FROM PAGE 167 ---
+https://t4tutorials.com/data-discretization-in-data-mining/Problem
+Table shows marks obtained to students in a class. Calculate mean, median and 
+Mode.
+
+--- TEXT FROM PAGE 168 ---
+Dispersion of Data
+•Dispersion of data used to understand the distribution of data . It 
+helps to understand the variation of data.
+•Range, IQR, Variance, and Standard Deviation are the methods used 
+to understand the distribution data. 
+--- TEXT FROM PAGE 169 ---
+Dispersion of Data- Range
+•The range is the easiest dispersion of data or measure of 
+variability.  The range can measure by subtracting the lowest 
+value from the massive Number . 
+•The wide range indicates high variability , and the small range 
+specifies low variability in the distribution. 
+•To calculate a range, prepare all the values in ascending order, 
+then subtract the lowest value from the highest value.
+•Range = Highest_value   – Lowest_value
+--- TEXT FROM PAGE 170 ---
+Dispersion of Data- Range
+
+--- TEXT FROM PAGE 171 ---
+Dispersion of Data- Range
+•The interquartile range (IQR) measures the spread of the middle half 
+of your data . It is the range for the middle 50% of your sample. 
+•Use the IQR to assess the variability where most of your values lie. 
+Larger values indicate that the central portion of your data spread 
+out further. 
+•Conversely, smaller values show that the middle values cluster more 
+tightly.
+--- TEXT FROM PAGE 172 ---
+Dispersion of Data- Range
+•To visualize the interquartile range, imagine dividing your data into quarters . Statisticians 
+refer to these quarters as quartiles and label them from low to high as Q1, Q2, Q3, and 
+Q4. The lowest quartile (Q1) covers the smallest quarter of values in your dataset. The 
+upper quartile (Q4) comprises the highest quarter of values. 
+•The interquartile range is the middle half of the data that lies between the upper and 
+lower quartiles . In other words, the interquartile range includes the 50% of data points 
+that are above Q1 and below Q4. The IQR is the red area in the graph below, containing 
+Q2 and Q3 (not labeled).
+
+--- TEXT FROM PAGE 173 ---
+Dispersion of Data-Range
+•When measuring variability, statisticians prefer using the interquartile range 
+instead of the full data range because extreme values and outliers affect it less . 
+Typically, use the IQR with a measure of central tendency, such as the median, to 
+understand your data’s center and spread.
+•Unlike the more familiar mean and standard deviation, the interquartile range and 
+the median are robust measures.  Outliers do not strongly influence either statistic 
+because they don’t depend on every value. Additionally, like the median, the 
+interquartile range is superb for skewed distributions.
+•IQR = Q3 – Q1
+•Equivalently, the interquartile range is the region between the 75th and 25th 
+percentile (75 – 25 = 50% of the data).
+--- TEXT FROM PAGE 174 ---
+Dispersion of Data- Range
+•Steps:
+•Step 1: Put the numbers in order.
+1, 2, 5, 6, 7, 9, 12, 15, 18, 19, 27.
+•Step 2: Find the median.
+1, 2, 5, 6, 7 , 9, 12, 15, 18, 19, 27.
+•Step 3: Place parentheses around the numbers above and below the median. 
+Not necessary statistically , but it makes Q1 and Q3 easier to spot.
+(1, 2, 5, 6, 7), 9, (12, 15, 18, 19, 27).
+•Step 4: Find Q1 and Q3
+Think of Q1 as a median in the lower half of the data and think of Q3 as a median for the 
+upper half of data.
+(1, 2, 5, 6, 7),  9, ( 12, 15, 18, 19, 27). Q1 = 5 and Q3 = 18.
+•Step 5: Subtract Q1 from Q3 to find the interquartile range .
+18 – 5 = 13.
+--- TEXT FROM PAGE 175 ---
+Dispersion of Data- Range
+IQR uses a box plot to find the outliers. ”To estimating IQR, all the values form (sort) in the ascending order else it will provide a 
+negative value, and that influences to find the outliers.”
+--- TEXT FROM PAGE 176 ---
+Dispersion of Data- Variance
+Population variance
+Sample variance
+
+--- TEXT FROM PAGE 177 ---
+Dispersion of Data- Standard Deviation
+Standard deviation is a squared root of the variance.  Low standard deviation indicates data points close to mean. 
+The normal distribution is conventional bits of help to understand the standard deviation .
+68 % of values lie within 1 standard deviation.
+95 % of values lies within 2 standard deviation.
+99.7 % of values lie within 3 standard deviation.
+
+--- TEXT FROM PAGE 178 ---
+Dispersion of Data- Standard Deviation
+Quartiles and percentiles are a measures of variation, which describes how spread out the data is.
+Quartiles
+•Quartiles are values that separate the data into four equal parts.
+•Here is a histogram of the age of all 934 Nobel Prize winners up to the year 2020, showing the quartiles:
+The quartiles (Q0,Q1,Q2,Q3,Q4) are the values that separate each 
+quarter.
+Between Q0 and Q1 are the 25% lowest values in the data. Between Q1 
+and Q2 are the next 25%. And so on.
+•Q0 is the smallest value in the data.
+•Q1 is the value separating the first quarter from the second quarter of 
+the data.
+•Q2 is the middle value (median), separating the bottom from the top 
+half.
+•Q3 is the value separating the third quarter from the fourth quarter
+•Q4 is the largest value in the data.
+--- TEXT FROM PAGE 179 ---
+Measures of Central Tendency
+•Measures of central tendency are the measures that are used 
+to describe the distribution of data using a single value. 
+•Mean, Median and Mode are the three measures of central 
+tendency.
+•Mode, Median, Mean, Range, and Standard Deviation (1.3) - YouTube
+Mean:
+•The arithmetic mean is the average of all the data points.
+•If there are n number of observations and xi is the ith 
+observation, then mean is:
+
+--- TEXT FROM PAGE 180 ---
+Measures of Central Tendency
+Mean:
+•Eg: Consider the data frame below that has the names of seven employees and 
+their salaries. To find the mean or the average salary of the employees, you can use 
+the mean() functions in Python.
+
+--- TEXT FROM PAGE 181 ---
+Measures of Central Tendency
+Median:
+Median is the middle value that divides the data into two equal parts once 
+it sorts the data in ascending order.
+If the total number of data points (n) is odd, the median is the value at 
+position (n+1)/2.
+When the total number of observations (n) is even, the median is the 
+average value of observations at n/2 and (n+2)/2 positions.
+The median() function in Python can help you find the median value of a 
+column. From the above data frame, you can find the median salary as:
+
+--- TEXT FROM PAGE 182 ---
+Measures of Central Tendency
+Mode:
+The mode is the observation (value) that occurs most frequently in 
+the data set. There can be over one mode in a dataset.
+Given below are the heights of students (in cm) in a class:
+155, 157, 160, 159, 162, 160, 161, 165, 160, 158
+Mode = 160 cm.
+The mode salary from the data frame can be calculated as:
+
+--- TEXT FROM PAGE 183 ---
+Variance and Standard Deviation
+•Variance is used to measure the variability in the data from 
+the mean. 
+•Consider the below dataset.
+
+--- TEXT FROM PAGE 184 ---
+Variance and Standard Deviation
+•Standard deviation in statistics is the square root of the variance. Variance and 
+standard deviation represent the measures of fit, meaning how well the mean 
+represents the data.To calculate the variance of the Grade, use the following:
+
+--- TEXT FROM PAGE 185 ---
+Variance and Standard Deviation
+•You can find the standard deviation using the std() function 
+in Python.
+
+--- TEXT FROM PAGE 186 ---
+Range and Interquartile Range
+Range:
+The Range in statistics is the difference between the maximum and 
+the minimum value of the dataset.
+
+--- TEXT FROM PAGE 187 ---
+Range and Interquartile Range
+Interquartile Range (IQR) :
+The IQR is a measure of the distance between the 1st quartile (Q1) 
+and 3rd quartile (Q3).
+Percentiles (1.7) - YouTube
+
+--- TEXT FROM PAGE 188 ---
+Skewness and Kurtosis
+Skewness:
+Skewness measures the shape of the distribution. A distribution is symmetrical when the proportion of 
+data at an equal distance from the mean (or median) is equal. If the values extend to the right, it is 
+right-skewed, and if the values extend left, it is left-skewed.
+Skewness And Kurtosis And Moments | What Is Skewness And Kurtosis? | Statistics | Simplilearn - Yo
+uTube
+
+--- TEXT FROM PAGE 189 ---
+Skewness and Kurtosis
+Kurtosis:
+Kurtosis in statistics is used to check whether the tails of a given 
+distribution have extreme values. It also represents the shape of a 
+probability distribution.
+
+--- TEXT FROM PAGE 190 ---
+Gaussian Distribution
+•In statistics and probability, Gaussian (normal) distribution is a popular continuous 
+probability distribution for any random variable. It is characterized by 2 parameters (mean μ 
+and standard deviation σ). Many natural phenomena follow a normal distribution, such as 
+the heights of people and IQ scores.
+•The Normal Distribution and the 68-95-99.7 Rule (5.2) - YouTube
+
+--- TEXT FROM PAGE 191 ---
+Properties of Gaussian Distribution
+•The mean, median, and mode are the same
+•It has a symmetrical bell shape
+•68% data lies within 1 standard deviation of the mean
+•95% data lie within 2 standard deviations of the mean
+•99.7% of the data lie within 3 standard deviations of the 
+mean
+--- TEXT FROM PAGE 192 ---
+Gaussian Distribution
+
+--- TEXT FROM PAGE 193 ---
+Central Limit Theorem
+•According to the central limit theorem, given a population with mean as μ and standard 
+deviation as σ, if you take large random samples from the population, then the distribution of 
+the sample means will be roughly normally distributed, irrespective of the original population 
+distribution.
+•Rule of Thumb: For the central limit theorem to hold true, the sample size should be greater 
+than or equal to 30.
+•Central limit theorem - YouTube
+
+--- TEXT FROM PAGE 194 ---
+Statistical Inference 
+Statistical Inference is defined as the procedure of analyzing the result and making conclusions from data 
+based on random variation.  
+The two applications of statistical inference are  hypothesis testing and confidence interval. 
+Statistical inference is the technique of making decisions about the parameters of a population that relies on random 
+sampling. It enables us to assess the relationship between dependent and independent variables.
+The components used for making the statistical inference are:
+•Sample Size
+•Variability in the sample
+•Size of the observed difference
+Confidence interval. 
+a range of values so defined that there is a specified probability that the value of a parameter lies within 
+it.
+--- TEXT FROM PAGE 195 ---
+Steps in Testing for Statistical Significance
+1) State the Research Hypothesis
+2) State the Null Hypothesis
+3) Select a probability of error level (alpha 
+level)
+4) Select and compute the test for statistical 
+significance
+5) Interpret the results Statistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 196 ---
+1) State the Research Hypothesis
+•A research hypothesis states the expected relationship between two variables . It 
+may be stated in general terms, or it may include dimensions of direction and 
+magnitude . For example,
+•General: The length of the job training program is related to the rate of job 
+placement of trainees.
+•Direction:  The longer the training program, the higher the rate of job placement 
+of trainees.
+    Magnitude: Longer training programs will place twice as many trainees into jobs 
+as shorter programs.
+    General: Graduate Assistant pay is influenced by gender.
+    Direction: Male graduate assistants are paid more than female graduate 
+assistants.
+    Magnitude: Female graduate assistants are paid less than 75% of what male 
+graduate assistants are paid.Statistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 197 ---
+2) State the Null Hypothesis
+•A null hypothesis usually states that there is no relationship 
+between the two variables . For example,
+•There is no relationship between the length of the job training 
+program and the rate of job placement of trainees.
+•Graduate assistant pay is not influenced by gender.
+•Researchers use a null hypothesis in research because it is easier to 
+disprove a null hypothesis than it is to prove a research hypothesisStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 198 ---
+•Even in the best research project, there is always a possibility (hopefully a small 
+one) that the researcher will make a mistake regarding the relationship between 
+the two variables. There are two possible mistakes or errors. The first is called a 
+Type I error . This occurs when the researcher assumes that a relationship exists 
+when in fact the evidence is that it does not . In a Type I error, the researcher 
+should accept the null hypothesis and reject the research hypothesis, but the 
+opposite occurs. The probability of committing a Type I error is called alpha. 
+•    The second is called a Type II error . This occurs when the researcher assumes 
+that a relationship does not exist when in fact the evidence is that it does. In a 
+Type II error, the researcher should reject the null hypothesis and accept the 
+research hypothesis, but the opposite occurs. The probability of committing a 
+Type II error is called beta . 3) TYPE I AND TYPE II ERRORSStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 199 ---
+In this example, which type of error would you prefer to commit?
+    Research Hypothesis : The new drug is better at treating heart attacks than the 
+old drug
+    Null Hypothesis : The new drug is no better at treating heart attacks than the old 
+drug
+    If a Type I error is committed, then the new drug is assumed to be better when it 
+really is not (the null hypothesis should be accepted, but it is rejected). People may 
+be treated with the new drug, when they would have been better off with the old 
+one.
+    If a Type II error is committed, then the new drug is assumed to be no better 
+when it really is better (the null hypothesis should be rejected, but it is accepted). 
+People may not be treated with the new drug, although they would be better off 
+than with the old one. 3) TYPE I AND TYPE II ERRORSStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 200 ---
+4) SELECT A PROBABILITY OF ERROR LEVEL (ALPHA LEVEL)
+Researchers generally specify the probability of committing a Type I error that they 
+are willing to accept, i.e., the value of alpha . 
+In the social sciences , most researchers select an alpha=.05. This means that they 
+are willing to accept a probability of 5% of making a Type I error, of assuming a 
+relationship between two variables exists when it really does not. 
+In research involving public health , however, an alpha of .01 is not unusual. 
+Researchers do not want to have a probability of being wrong more than 0.1% of the 
+time, or one time in a thousand .  If the relationship between the two variables is 
+strong (as assessed by a Measure of Association), and the level chosen for alpha is 
+.05, then moderate or small sample sizes will detect it. As relationships get weaker, 
+however, and/or as the level of alpha gets smaller, larger sample sizes will be 
+needed for the research to reach statistical significance. 3) TYPE I AND TYPE II ERRORSStatistical Inference by Hypothesis Testing 
+--- TEXT FROM PAGE 201 ---
+Hypothesis Testing
+•Hypothesis testing is a statistical analysis to make decisions using 
+experimental data. It allows you to statistically back up some findings 
+you have made in looking at the data. In hypothesis testing, you make 
+a claim and the claim is usually about population parameters such as 
+mean, median, standard deviation, etc.
+•The assumption made for a statistical test is called the null hypothesis 
+(H0).
+•The Alternative hypothesis (H1) contradicts the null hypothesis stating 
+that the assumptions do not hold true at some level of significance.
+•Hypothesis testing lets you decide to either reject or retain a null 
+hypothesis.
+Example: H0: The average BMI of boys and girls in a class is the same
+•    H1: The average BMI of boys and girls in a class is not the same
+hypothesis testing statistics simplilearn  - YouTube
+--- TEXT FROM PAGE 202 ---
+Hypothesis Testing
+•To determine whether a finding is statistically significant, 
+you need to interpret the p-value. It is common to 
+compare the p-value to a threshold value called the 
+significance level.
+•It often sets the level of significance to 5% or 0.05.
+•If the p-value > 0.05 - Accept the null hypothesis.
+•If the p-value < 0.05 - Reject the null hypothesis.
+Some popular hypothesis tests are:
+•Chi-square test
+•T-test
+•Z-test
+•Analysis of Variance (ANOVA)
+--- TEXT FROM PAGE 203 ---
+Statistical learning 
+•Statistical learning theory is a framework for machine learning that draws from 
+statistics and functional analysis .
+•It deals with finding a predictive function based on the data presented . 
+•The main idea in statistical learning theory is to build a model that can draw 
+conclusions from data and make predictions .
+•Statistical learning theory has led to successful applications in fields such as  co
+mputer vision , speech recognition , and bioinformatics .
+--- TEXT FROM PAGE 204 ---
+Statistical learning 
+•The goals of learning are understanding and prediction. Learning falls into many categories, 
+including supervised learning , unsupervised learning ,  and reinforcement learning .
+•From the perspective of statistical learning theory, supervised learning is best understood.
+•Supervised learning involves learning from a training set  of data. Every point in the training is an 
+input-output pair, where the input maps to an output.
+•The learning problem consists of inferring the function that maps between the input and the 
+output, such that the learned function can be used to predict the output from future input.
+--- TEXT FROM PAGE 205 ---
+Difference between Statistical Learning & 
+Machine Learning
+•Both methods are data dependent . However, Statistical Learning relies on rule-based 
+programming ; it is formalized in the form of relationship between variables, where 
+Machine Learning learns from data without explicitly programmed instructions.
+•Statistical Learning is based on a smaller dataset with a few attributes, compared to 
+Machine Learning where it can learn from billions of observations and attributes.
+•Statistical Learning operates on assumptions , such as normality, no multi-collinearity, 
+homoscedasticity, etc. when Machine Learning is not as assumptions dependent and in 
+most of the cases ignores them.
+--- TEXT FROM PAGE 206 ---
+Difference between Statistical Learning & 
+Machine Learning
+•Statistical Learning is mostly about inferences , most of the idea is generated from 
+the sample, population, and hypothesis, in comparison to Machine Learning which 
+emphasizes predictions , supervised learning, unsupervised learning, and semi-
+supervised learning.
+•Statistical Learning is math intensive which is based on the coefficient estimator 
+and requires a good understanding of your data. On the other hand, Machine 
+Learning identifies patterns from your dataset through the iterations which 
+require a way less of human effort
+--- TEXT FROM PAGE 207 ---
+Feature Representation
+•Representation learning is a very important aspect of machine learning which 
+automatically discovers the feature patterns in the data .
+•When the machine is provided with the data, it learns the representation itself 
+without any human intervention . 
+•The goal of representation learning is to train machine learning algorithms to 
+learn useful representations , such as those that are interpretable, incorporate 
+latent features, or can be used for transfer learning.
+--- TEXT FROM PAGE 208 ---
+Feature representation
+•Assume you’re developing a machine-learning algorithm to predict dog breeds based on 
+pictures.
+•Because image data provides all of the answers, the engineer must rely heavily on it when 
+developing the algorithm.
+•Each observation or feature in the data describes the qualities of the dogs .
+•The machine learning system that predicts the outcome must comprehend how each 
+attribute interacts with other outcomes  such as Pug, Golden Retriever, and so on.
+--- TEXT FROM PAGE 209 ---
+Feature representation
+•As a result, if there is any noise or irregularity in the input, the result can be 
+drastically different, which is a risk with most machine learning algorithms.
+•The majority of machine learning algorithms have only a basic 
+understanding of the data. So in such cases, the solution is to provide a more 
+abstract representation of data .
+•It’s impossible to tell which features should be extracted for many tasks. 
+This is where the concept of representation learning takes shape.
+--- TEXT FROM PAGE 210 ---
+Representation Learning
+•Representation learning is a class of machine learning approaches that allow a 
+system to discover the representations required for feature detection or 
+classification from raw data. 
+•The requirement for manual feature engineering is reduced by allowing a 
+machine to learn the features and apply them  to a given activity.
+•Representation learning works by reducing high-dimensional data to low-
+dimensional data , making it easier to discover patterns and anomalies while 
+also providing a better understanding of the data’s overall behaviour
+--- TEXT FROM PAGE 211 ---
+ Feature Extraction
+•Feature extraction is a part of the dimensionality reduction process , in which, an 
+initial set of the raw data is divided and reduced to more manageable groups. 
+•The most important characteristic of these large data sets  is that they have a large 
+number of variables.
+•These variables require a lot of computing resources  to process. So Feature 
+extraction helps  to get the best feature  from those big data sets by selecting  and 
+combining variables  into features, thus, effectively reducing the amount of data.
+--- TEXT FROM PAGE 212 ---
+Why Feature Extraction is Useful?
+•The technique of extracting the features is useful when you have a large data set 
+and need to reduce the number of resources without losing any important or 
+relevant information.
+•Feature extraction helps to reduce the amount of redundant data from the data 
+set.
+--- TEXT FROM PAGE 213 ---
+Applications of Feature Extraction
+•Bag of Words- Bag-of-Words  is the most used technique for natural language processing.
+•In this process they  extract the words or the features from a sentence, document, website,  
+etc. and then they classify them into the frequency of use .
+•Image Processing  –Image processing is one of the best and most interesting domain.
+•In this domain basically you will start playing with your images in order to understand them. 
+So here we use many techniques which includes feature extraction as well and algorithms to 
+detect features such as shaped, edges, or motion in a digital image or video to process them.
+--- TEXT FROM PAGE 214 ---
+Applications of Feature Extraction
+•Auto-encoders: The main  purpose of the auto-encoders  is 
+efficient data coding  which is unsupervised in nature. 
+•So Feature extraction procedure is applicable here to identify 
+the key features  from the data to code by learning from the 
+coding of the original data set to derive new ones .
+
+--- CONTENT FROM FILE: I and E.pdf ---
+
+
+--- TEXT FROM PAGE 1 ---
+CERTIFICATE OF PARTICIPATION
+gaining essential skills in ideation, prototyping, business
+modeling, and financial planning.
+This certificate recognises their commitment to learning and
+ability to drive innovation and impact.This is to certify that
+Ankith D Prabhu
+has successfully participated in the
+Ignite Bootcamp - Idea to PlanonOctober 17, 2025
+SCAN & VERIFYMeetul Patel
+President
+Wadhwani Global Entrepreneur This certificate confirms the completion of 18 hours of training
